@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   canary-trava:
-    name: Canário A49 mensagem (README + THREAT-MODEL)
+    name: Canário A49 presente (README + THREAT-MODEL)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -39,5 +39,5 @@ jobs:
               echo "FALHOU (A49): URL do canário ausente em $arquivo - o canário não pode sumir em silêncio."
               exit 1
             fi
-            echo "A49 OK: canário mensagem em $arquivo"
+            echo "A49 OK: canário presente em $arquivo"
           done
