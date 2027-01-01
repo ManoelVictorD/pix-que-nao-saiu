@@ -2,7 +2,7 @@
   "description": "Pix parado no banco: confira o extrato desde 29/12/2026, separe fato de relato e decida sem pagar duas vezes, com contestação em até 80 dias e alternativa por data. PWA offline, tudo local, sem pedir senha.",
   "devDependencies": {
     "@stryker-mutator/core": "^10.1.1",
-    "@stryker-mutator/vitest-runner": "^10.1.1",
+    "@stryker-mutator/vitest-runner": "^10.2.0",
     "@vitest/coverage-v8": "^5.1.2",
     "axe-core": "^4.14.1",
     "jsdom": "^31.3.0",
