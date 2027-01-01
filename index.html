@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pix Que Não Saiu: paguei, não chegou, pago de novo?</title>
+<meta name="description" content="O Pix parou no banco e o valor não chegou? Confira o extrato desde 29/12, separe fato de relato e decida sem pagar duas vezes. Grátis, offline, sem cadastro e sem pedir senha.">
+<meta name="theme-color" content="#3b1470">
+<!--
+  CSP via meta (GitHub Pages não permite header). Sem a diretiva de
+  framing: ela só vale por header e o navegador emite mensagem no
+  console (baseline A39). A proteção contra framing é o frame-buster
+  em JS (frame-buster.js), registrado no THREAT-MODEL.
+-->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./frame-buster.js"></script>
+<script src="./observabilidade-ui.js"></script>
+<link rel="preload" href="./src/fonts/liberation-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./src/fonts/liberation-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./src/styles.css">
+<link rel="stylesheet" href="elevacao-a11y.css">
+<meta property="og:title" content="Pix Que Não Saiu">
+<meta property="og:description" content="Decisão local na parada do Pix: extrato desde 29/12, regra de nunca repagar sem prova, contestação em até 80 dias e alternativa por data.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pix Que Não Saiu", "url": "https://manoelvictord.github.io/pix-que-nao-saiu/", "description": "Confira se o Pix debitou, se chegou e se deve pagar de novo: extrato desde 29/12/2026, fato contra relato, contestação em até 80 dias e alternativa por data. Grátis, offline, sem cadastro e sem pedir senha.", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="extrato-topo">
+  <div class="extrato-grade">
+    <div class="lancamento" role="img" aria-label="Extrato de conferência com três datas da parada: extrato desde 29 de dezembro, envio suspenso em 30 de dezembro e contestação em até 80 dias">
+      <span class="lancamento-furo" aria-hidden="true"></span>
+      <p class="lancamento-depara" aria-hidden="true">Extrato de conferência<br>Antes de pagar de novo</p>
+      <p class="lancamento-nome" aria-hidden="true">Pix Que<br>Não Saiu</p>
+      <ul class="datas-parada" aria-hidden="true">
+        <li class="data-parada data-29"><strong>29/12</strong><span>extrato desde aqui</span></li>
+        <li class="data-parada data-30"><strong>30/12</strong><span>envio suspenso no BRB</span></li>
+        <li class="data-parada data-80"><strong>80 dias</strong><span>janela de contestação</span></li>
+      </ul>
+    </div>
+    <div class="extrato-texto">
+      <p class="extrato-kicker">Parada do Pix no BRB · comunicado de 30/12/2026</p>
+      <h1>Paguei, não chegou.<span>Pago de novo? Quase nunca.</span></h1>
+      <p class="extrato-sub">Em <strong>30/12/2026</strong> o BRB comunicou ocorrência de segurança interna ligada ao Pix: <strong>envio suspenso</strong>, recebimento voltando aos poucos e saldos íntegros segundo o banco. Na virada, <strong>TED não compensa em 31/12 nem em 01/01</strong>. Antes de repetir o pagamento, confira o extrato desde <strong>29/12/2026</strong> e separe o que o banco confirmou do que é relato.</p>
+      <nav class="extrato-nav" aria-label="Navegação principal">
+        <a href="#conferir">Conferir o meu caso</a>
+        <a href="#salvos">Conferências salvas</a>
+        <a href="#fontes">Fontes e datas</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo" class="coluna-extrato">
+  <aside class="linha-tempo" aria-label="Linha do tempo da parada">
+    <svg class="linha-tempo-svg" viewBox="0 0 320 12" role="img" aria-label="De 29 de dezembro à janela de contestação de 80 dias"><line x1="4" y1="6" x2="316" y2="6" stroke="currentColor" stroke-width="3"/><circle cx="10" cy="6" r="5" fill="currentColor"/><circle cx="110" cy="6" r="5" fill="currentColor"/><circle cx="210" cy="6" r="5" fill="currentColor"/><circle cx="310" cy="6" r="5" fill="currentColor"/></svg>
+    <ol class="linha-tempo-datas">
+      <li><strong>29/12/2026</strong><span>extrato desde aqui</span></li>
+      <li><strong>30/12/2026</strong><span>envio suspenso no BRB</span></li>
+      <li><strong>31/12 e 01/01</strong><span>TED não compensa</span></li>
+      <li><strong>80 dias</strong><span>janela de contestação</span></li>
+    </ol>
+  </aside>
+  <section id="conferir" class="folha" aria-labelledby="titulo-conferir">
+    <h2 id="titulo-conferir" class="titulo-secao">Conte o seu caso, linha a linha do extrato</h2>
+    <form id="form-conferencia" novalidate>
+      <ol class="linhas-extrato">
+      <li class="linha-lancamento"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">1</span> Qual é o seu lado do caso?</legend>
+        <label class="opcao"><input type="radio" name="canal" value="quem-pagou"> Eu paguei e o valor não chegou</label>
+        <label class="opcao"><input type="radio" name="canal" value="quem-recebeu"> Eu deveria receber e não caiu</label>
+        <label class="opcao"><input type="radio" name="canal" value="conta-vencendo"> Tenho conta vencendo na virada</label>
+      </fieldset></li>
+      <li class="linha-lancamento"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">2</span> O que o extrato mostra desde 29/12/2026?</legend>
+        <label class="opcao"><input type="radio" name="motivo" value="debito-sem-credito"> Saiu da minha conta e não chegou</label>
+        <label class="opcao"><input type="radio" name="motivo" value="sem-debito"> Não saiu nada da minha conta</label>
+        <label class="opcao"><input type="radio" name="motivo" value="debito-duplicado"> Saiu duas vezes ou em dobro</label>
+      </fieldset></li>
+      <li class="linha-lancamento"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">3</span> Você tem o comprovante?</legend>
+        <label class="opcao"><input type="radio" name="tipoProduto" value="comprovante-com-id"> Comprovante com identificador da transação</label>
+        <label class="opcao"><input type="radio" name="tipoProduto" value="comprovante-sem-id"> Comprovante sem identificador visível</label>
+        <label class="opcao"><input type="radio" name="tipoProduto" value="sem-comprovante"> Sem comprovante, só a tela de erro</label>
+      </fieldset>
+      <button type="button" class="botao-ajuda" popovertarget="ajuda-duravel">Por que o identificador importa?</button>
+      <div id="ajuda-duravel" popover class="ajuda-popover"><p><strong>Rastreio:</strong> o identificador é o código que o banco usa para seguir o valor: saiu, parou onde, chegou ou não.</p><p><strong>Prova:</strong> comprovante de quem pagou não é crédito de quem recebe. Só o extrato de quem recebe confirma.</p><p><strong>Regra:</strong> nunca repague sem prova do destino do primeiro valor.</p></div></li>
+      <li class="linha-lancamento"><div class="campo">
+        <label for="data-base"><span class="passo-num">4</span> Quando foi a tentativa de pagamento?</label>
+        <input id="data-base" name="dataBase" type="date" autocomplete="off">
+        <p class="ajuda">A data ancora a janela de contestação de até 80 dias e a conferência do extrato desde 29/12/2026.</p>
+      </div></li>
+      <li class="linha-lancamento"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">5</span> O que o banco confirmou no seu caso?</legend>
+        <label class="opcao"><input type="radio" name="nota" value="banco-confirmou"> O banco confirmou a suspensão do envio</label>
+        <label class="opcao"><input type="radio" name="nota" value="banco-sem-resposta"> O banco ainda não respondeu o meu caso</label>
+        <label class="opcao"><input type="radio" name="nota" value="relato-rede-social"> Só vi relato em rede social</label>
+      </fieldset></li>
+      <li class="linha-lancamento"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">6</span> Há vencimento apertando?</legend>
+        <label class="opcao"><input type="radio" name="embalagem" value="vence-hoje"> Vence hoje ou já venceu</label>
+        <label class="opcao"><input type="radio" name="embalagem" value="vence-depois"> Vence nos próximos dias</label>
+        <label class="opcao"><input type="radio" name="embalagem" value="sem-vencimento"> Sem vencimento apertando</label>
+      </fieldset></li>
+      <li class="linha-lancamento"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">7</span> Qual alternativa você tem?</legend>
+        <label class="opcao"><input type="radio" name="promessa" value="outro-banco"> Tenho conta em outro banco</label>
+        <label class="opcao"><input type="radio" name="promessa" value="ted-ou-boleto"> Posso usar TED ou boleto</label>
+        <label class="opcao"><input type="radio" name="promessa" value="nenhuma"> Nenhuma alternativa agora</label>
+      </fieldset></li>
+      <li class="linha-lancamento"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">8</span> Marque o que também aconteceu</legend>
+        <label class="opcao"><input type="checkbox" id="essencial" name="essencial"> É conta essencial: energia, água, aluguel ou folha</label>
+        <label class="opcao"><input type="checkbox" id="defeito-oculto" name="defeitoOculto"> O saldo caiu sem crédito confirmado do outro lado</label>
+      </fieldset>
+      <fieldset class="campo-opcoes">
+        <legend>Você já pagou de novo ou liberou a mercadoria?</legend>
+        <label class="opcao"><input type="radio" name="situacao" value="ainda-nao"> Ainda não paguei de novo</label>
+        <label class="opcao"><input type="radio" name="situacao" value="ja-repaguei"> Já paguei de novo</label>
+        <label class="opcao"><input type="radio" name="situacao" value="liberei-mercadoria"> Já liberei a mercadoria ou o serviço</label>
+      </fieldset></li>
+      <li class="linha-lancamento"><div class="campo-duplo">
+        <div class="campo">
+          <label for="produto"><span class="passo-num">9</span> Quem recebe (opcional, para o texto pronto)</label>
+          <input id="produto" name="produto" type="text" maxlength="60" autocomplete="off" placeholder="ex.: loja do bairro">
+        </div>
+        <div class="campo">
+          <label for="loja">Valor (opcional)</label>
+          <input id="loja" name="loja" type="text" maxlength="60" autocomplete="off" placeholder="ex.: R$ 850">
+        </div>
+      </div>
+      <p class="ajuda">Nome e valor só entram no texto pronto e ficam neste aparelho. Nada é enviado para servidor nenhum. Nunca digite senha, CPF ou dado bancário aqui.</p></li>
+      </ol>
+
+      <div class="saida-form">
+        <p id="erro-form" class="erro" role="alert" hidden></p>
+        <button type="submit" class="botao-extrato">Conferir antes de repagar</button>
+        <button type="button" id="botao-exemplo" class="botao-secundario">Ver um exemplo</button>
+      </div>
+    </form>
+    <div id="resultado" aria-live="polite" aria-busy="false"><div class="estado-vazio" data-estado="vazio"><p>Nenhuma conferência ainda. Conte o que o extrato mostra, o que o banco confirmou e se você já repagou, e a decisão aparece aqui: repagar ou não, alternativa por data, contestação e texto pronto para quem recebe.</p></div></div>
+  </section>
+
+  <section id="salvos" class="folha" aria-labelledby="titulo-salvos">
+    <h2 id="titulo-salvos" class="titulo-secao">Conferências salvas neste aparelho</h2>
+    <p class="ajuda">Salvas só aqui, no seu navegador. Nada é enviado para servidor nenhum.</p>
+    <div id="lista-salvos"><p class="estado-vazio" data-estado="vazio">Nada salvo ainda. Faça uma conferência e toque em "Salvar esta conferência".</p></div>
+    <div class="acoes-salvos">
+      <button type="button" id="exportar" class="botao-secundario">Exportar salvos (.json)</button>
+      <label class="botao-secundario rotulo-arquivo" for="importar">Importar salvos</label>
+      <input type="file" id="importar" accept="application/json,.json" class="oculto">
+    </div>
+    <p id="erro-salvos" class="erro" role="alert" hidden></p>
+  </section>
+
+  <section id="fontes" class="folha" aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes" class="titulo-secao">De onde vem cada regra</h2>
+    <ul class="fontes">
+      <li><strong>Envio suspenso:</strong> comunicado ao mercado do BRB repercutido por Correio Braziliense e Poder360 em 30/12/2026: ocorrência de segurança interna ligada ao Pix, envio suspenso, recebimento voltando aos poucos, contas e saldos íntegros segundo o banco.</li>
+      <li><strong>TED na virada:</strong> calendário repercutido em 30/12/2026: TED não compensa em 31/12/2026 nem em 01/01/2027.</li>
+      <li><strong>Extrato desde 29/12/2026:</strong> conferência que separa débito confirmado, crédito confirmado e relato sem prova, antes de qualquer novo pagamento.</li>
+      <li><strong>Contestação:</strong> no aplicativo do próprio banco, pelo extrato da transação, com janela de até 80 dias; quanto antes, maior a chance de bloqueio cautelar.</li>
+      <li><strong>Fato contra relato:</strong> o que o banco confirmou em comunicado é fato; relato de rede social é relato, nunca prova de débito ou de crédito.</li>
+    </ul>
+    <p class="aviso-educativo">Ferramenta educativa e gratuita, sem vínculo com BRB, Banco Central ou qualquer banco. Ela não coleta dados e nunca pede senha, CPF ou dado bancário. Fatos conferidos em 01/01/2027, com comunicado do BRB de 30/12/2026. O estado do seu pagamento só o seu extrato e o seu banco confirmam.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p>Pix Que Não Saiu: extrato desde 29/12, nunca repagar sem prova, contestação em até 80 dias e alternativa por data. Tudo no seu aparelho.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="erro">O Pix Que Não Saiu precisa de JavaScript para funcionar: toda a conferência é local, no seu aparelho.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
